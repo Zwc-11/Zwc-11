@@ -1,0 +1,99 @@
+{
+  "login": "Zwc-11",
+  "title": "caesar@github",
+  "sections": [
+    {
+      "fields": [
+        [
+          "OS",
+          "Windows"
+        ],
+        [
+          "Uptime.GitHub",
+          "{uptime}"
+        ],
+        [
+          "Host",
+          "University of Waterloo"
+        ],
+        [
+          "Kernel",
+          "Computing & Financial Management"
+        ],
+        [
+          "IDE",
+          "VS Code, Claude Code"
+        ]
+      ]
+    },
+    {
+      "fields": [
+        [
+          "Work.Now",
+          "Forward-Deployed AI @ ecobee"
+        ],
+        [
+          "Work.Contract",
+          "Full-Stack AI Engineer @ WDI"
+        ],
+        [
+          "Work.Before",
+          "Gore Mutual, CSAA"
+        ]
+      ]
+    },
+    {
+      "fields": [
+        [
+          "Languages.Programming",
+          "Python, TypeScript, C++, SQL"
+        ],
+        [
+          "Languages.Real",
+          "English, Chinese"
+        ]
+      ]
+    },
+    {
+      "fields": [
+        [
+          "Hobbies.Software",
+          "AI agents, Robotics, Order flow, CP"
+        ],
+        [
+          "Hobbies.Offline",
+          "FRC/VEX coaching, TikTok"
+        ],
+        [
+          "Hackathons",
+          "HTN '26 1st Place, LA Hacks Visa Winner"
+        ]
+      ]
+    },
+    {
+      "title": "- Contact",
+      "fields": [
+        [
+          "Web",
+          "caesarzhou.com"
+        ],
+        [
+          "Email",
+          "caesar.zwc.0611@gmail.com"
+        ],
+        [
+          "LinkedIn",
+          "in/caesar-zhou-487558249"
+        ],
+        [
+          "X/Twitter",
+          "@Quant_cz"
+        ],
+        [
+          "Devpost",
+          "Caesarz"
+        ]
+      ]
+    }
+  ]
+}
