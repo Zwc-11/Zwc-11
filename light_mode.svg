@@ -88,8 +88,8 @@
 <path d="M462.4 62.0H897.8" stroke="#c2b19c" stroke-width="2" stroke-linecap="round" stroke-dasharray="0 7"/>
 <text x="408.0" y="86.0" fill="#c2b19c">·</text>
 <text x="424.0" y="86.0" fill="#a4521f">Uptime.GitHub:</text>
-<text x="974.0" y="86.0" fill="#2f6b4f" text-anchor="end">4 years, 9 months, 9 days</text>
-<path d="M566.4 82.0H727.6" stroke="#c2b19c" stroke-width="2" stroke-linecap="round" stroke-dasharray="0 7"/>
+<text x="974.0" y="86.0" fill="#2f6b4f" text-anchor="end">4 years, 9 months, 10 days</text>
+<path d="M566.4 82.0H718.2" stroke="#c2b19c" stroke-width="2" stroke-linecap="round" stroke-dasharray="0 7"/>
 <text x="408.0" y="106.0" fill="#c2b19c">·</text>
 <text x="424.0" y="106.0" fill="#a4521f">Host:</text>
 <text x="974.0" y="106.0" fill="#2f6b4f" text-anchor="end">University of Waterloo</text>
